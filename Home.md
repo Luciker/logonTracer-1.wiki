@@ -1,7 +1,7 @@
 
 安装neo4j
-`cd neo4j`
-`./bin/neo4j start`
+`cd neo4j
+./bin/neo4j start`
 下载logonTracer
 ##下载logontracer
 `git clone https://github.com/TheKingOfDuck/logonTracer.git`
