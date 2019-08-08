@@ -6,7 +6,7 @@ cd neo4j
 # 下载logonTracer
 ```
 ##下载logontracer
-git clone https://github.com/TheKingOfDuck/logonTracer.git
+git clone https://github.com/Luciker/logonTracer.git
 cd logonTracer
 python3.7 -m pip install -r requirements.txt
 ##导入日志
